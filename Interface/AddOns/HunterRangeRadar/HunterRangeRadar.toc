@@ -1,0 +1,9 @@
+## Interface: 160001
+## Title: Hunter Range Radar
+## Notes: Радар дистанции охотника: мили / мёртвая зона / дальняя / out of range
+## Notes-ruRU: Радар дистанции до цели для охотника (Forever 1.60.1)
+## Author: WoW Forever Addons
+## Version: 1.0.0
+## SavedVariables: HunterRangeRadarDB
+
+HunterRangeRadar.lua
